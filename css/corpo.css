@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+ 
+}
+#caixa{
+    width: 400px;
+    height: 450px;
+    border-radius: 10px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 1px 1px 12px 2px gray;
+    position: relative;
+    top: 50px;
+}
+#caixa2{
+    width: 400px;
+    height: 450px;
+    border-radius: 10px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 1px 1px 12px 2px gray;
+    position: relative;
+    top: 50px;
+    font-size: 20px;
+}
+#caixa2::before{
+    content:"✔️";
+    position: absolute;
+    font-size: 50px;
+    left: 170px;
+    top: 120px;
+}
+input[name="Nome"],
+     [name="Sobre"]{
+      border-top: none;
+      border-right: none;  
+      border-color: black;
+      border-width: 1px;
+}
+input[name="Email"],
+     [name="Senha"],
+     [name="Senha2"]{
+width: 350px;
+border-top: none;
+border-right: none;
+border-color: black;
+border-width: 1px;
+}
+.btn{
+position: relative;
+width: 200px;
+height: 50px;
+left: 70px;
+cursor: pointer;
+background-color:transparent;
+border: solid 1px;
+transition: 0.3s;
+overflow: hidden;
+z-index: 1;
+}
+.btn:hover{
+border-radius: 120px;
+}
+.btn:active{
+ transform: scale(0.95);
+ border-radius: 120px;
+}
+input::placeholder{
+padding-left: 10px;
+
+}
+input:focus{
+outline: none;
+}
+label{
+    font-size: 27px;
+    left: 115px;
+    position: relative;
+}

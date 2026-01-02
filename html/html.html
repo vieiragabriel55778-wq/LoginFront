@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/corpo.css">
+    <link rel="stylesheet" href="/css/footer.css">
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/Erros.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <form id="caixa">
+        <div><label for="">Cadastro</label></div>
+     <div id="NomeSobre">
+     <input type="text" name="Nome" id="Nome" placeholder="Nome">
+     <span class="Span Nome">!</span>
+     <small class="meng Nome">Nome invalido!</small>
+     <input type="text" name="Nome" id="Sobre" placeholder="Sobrenome">
+     <span class="Span Sobre">!</span>
+     <small class="Meng Sobre"></small>
+     </div>
+     <div>
+     <input type="email" name="Email" id="Email" placeholder="Email">
+     <span class="span Email">!</span>
+     <small class="meng Email">Email invalido!
+        precisa conter @ eu endereco
+     </small>   
+     </div>
+     <div>
+    <input type="password" name="Senha" id="Senha" placeholder="Senha">
+     <span class="span Senha">!</span>
+     <small class="meng Senha">Senha Incorreta
+        precisa de pelomenos um numero
+     </small>
+     </div>
+     <div>
+     <input type="password" name="Senha2" id="Senha2" placeholder="Didite a senha novamente">
+     <span class="span Senha2">!</span>
+     <small class="meng Senha2">Senha precisa ser igual</small>   
+     </div>
+         <div><input class="btn" type="submit" value="Enter"></div>
+    </form>
+
+    <div id="caixa2">
+        Ola,Bem vindo ao nosso site
+
+    </div>
+</body>
+<script type="module" src="/js/verifica.js" defer></script>
+<script type="module" src="/js/Erros.js" defer></script>
+</html>

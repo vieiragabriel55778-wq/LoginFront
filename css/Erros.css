@@ -1,0 +1,67 @@
+.meng{
+    position: absolute;
+    white-space: nowrap;
+    display: inline-block;
+    right:400px;
+    background-color:transparent;
+    color:transparent;
+    text-align: center;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    padding-top:13px;
+    border-radius: 10px;
+    cursor:default;
+}
+.meng::after{
+content:"";
+background:inherit;
+width: 20px;
+height: 20px;
+right: -9px;
+position: absolute;
+clip-path: polygon(100% 0,0 100%,100% 100%);
+transform: rotate(313deg);
+}
+.Span.Nome{
+    position: absolute;
+    left: 170px;
+    width: 16px;
+    height:16px;
+    color: white;
+    text-align: center;
+    font-weight: 900;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    background-color:transparent;
+    cursor: pointer;
+}
+.Span.Sobre{
+    position: absolute;
+    right:40px;
+     width: 16px;
+    height:16px;
+    color: white;
+    text-align: center;
+    font-weight: 900;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    background-color:transparent;
+    cursor: pointer;
+}
+.span{
+    position: absolute;
+    right: 40px;
+     width: 16px;
+    height:16px;
+    color: white;
+    text-align: center;
+    font-weight: 900;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    background-color:transparent;
+    cursor: pointer;
+}
